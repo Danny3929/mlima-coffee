@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mlima Coffee House, Kilimani</title>
+<meta name="description" content="Kenyan highland coffee, roasted every Monday and poured in Kilimani, Nairobi. Demo website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#top">Mlima</a>
+  <nav aria-label="Main">
+    <a href="#beans">Beans</a>
+    <a href="#menu">Menu</a>
+    <a href="#visit">Visit</a>
+    <a class="btn btn-small" href="#book">Book a table</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img src="img/p16.webp" alt="A barista pulling an espresso shot at the bar" width="1800" height="1200">
+    <div class="hero-copy">
+      <h1>Coffee from the mountain, poured in Kilimani.</h1>
+      <p>Single-origin beans from Nyeri and Kirinyaga, roasted every Monday.</p>
+      <div class="actions">
+        <a class="btn" href="#book">Book a table</a>
+        <a class="btn btn-ghost" href="#menu">See the menu</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="beans" class="band light">
+    <div class="wrap">
+      <h2>This week's beans</h2>
+      <p class="lead">Grown between 1,600 and 1,900 metres. Each one tastes of where it grew.</p>
+      <ul class="beans">
+        <li>
+          <span class="alt" aria-hidden="true">1,850 m</span>
+          <h3>Nyeri AA, Gatomboya</h3>
+          <p>Washed. Blackcurrant, grapefruit, brown sugar.</p>
+        </li>
+        <li>
+          <span class="alt" aria-hidden="true">1,700 m</span>
+          <h3>Kirinyaga AB, Kii</h3>
+          <p>Washed. Plum, black tea, honey.</p>
+        </li>
+        <li>
+          <span class="alt" aria-hidden="true">1,600 m</span>
+          <h3>Murang'a Peaberry</h3>
+          <p>Natural. Strawberry jam, cocoa, long finish.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="menu" class="band off">
+    <div class="wrap split">
+      <img class="tall" src="img/p3.webp" alt="A flat white with latte art on a saucer" loading="lazy" width="1800" height="2250">
+      <div>
+        <h2>The menu</h2>
+        <p class="lead">Prices in Kenyan shillings. Oat and almond milk at no extra cost.</p>
+        <dl class="menu">
+          <div><dt>Espresso</dt><dd>KES 200</dd></div>
+          <div><dt>Flat white</dt><dd>KES 320</dd></div>
+          <div><dt>Pour-over, any bean</dt><dd>KES 380</dd></div>
+          <div><dt>Iced dawa latte</dt><dd>KES 350</dd></div>
+          <div><dt>Masala chai</dt><dd>KES 250</dd></div>
+          <div><dt>Mandazi, two pieces</dt><dd>KES 120</dd></div>
+          <div><dt>Avocado toast on sourdough</dt><dd>KES 550</dd></div>
+          <div><dt>Beans to take home, 250 g</dt><dd>KES 1,400</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="photo-band">
+    <img src="img/p14.webp" alt="Guests working and chatting at the café bar" loading="lazy" width="1800" height="1200">
+  </section>
+
+  <section id="visit" class="band dark">
+    <div class="wrap split">
+      <div>
+        <h2>Visit us</h2>
+        <p class="lead">Argwings Kodhek Road, Kilimani. Two minutes from Yaya Centre.</p>
+        <table class="hours">
+          <caption>Opening hours</caption>
+          <tr><th scope="row">Monday to Friday</th><td>7:00 to 19:00</td></tr>
+          <tr><th scope="row">Saturday</th><td>8:00 to 20:00</td></tr>
+          <tr><th scope="row">Sunday</th><td>9:00 to 17:00</td></tr>
+        </table>
+        <p>Free Wi-Fi, plugs at every table, quiet hours before 10:00.</p>
+      </div>
+      <img class="tall" src="img/p15.webp" alt="Wooden tables and chairs inside the café" loading="lazy" width="1800" height="2250">
+    </div>
+  </section>
+
+  <section id="book" class="band light">
+    <div class="wrap narrow">
+      <h2>Book a table</h2>
+      <p class="lead">We hold tables for 15 minutes. Groups over 8, please call.</p>
+      <form id="booking" novalidate>
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" placeholder="0712 345 678" required></label>
+        <div class="row">
+          <label>Date<input name="date" type="date" required></label>
+          <label>Time<input name="time" type="time" min="07:00" max="19:00" required></label>
+          <label>Guests<input name="guests" type="number" min="1" max="8" value="2" required></label>
+        </div>
+        <p class="msg" role="status" aria-live="polite"></p>
+        <button class="btn" type="submit">Book a table</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Mlima Coffee House is a fictional café. This is a demo website by Dan M. Photos from Pexels.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
